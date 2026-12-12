@@ -42,8 +42,8 @@ A real-time chat application built with React for the frontend and Node.js with 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/RAJBARASARA/chat-app
-   cd chat-app
+   git clone https://github.com/RAJBARASARA/realtime-chat-mern
+   cd realtime-chat-mern
    ```
 
 2. Navigate to the backend directory and install dependencies:
@@ -97,7 +97,7 @@ A real-time chat application built with React for the frontend and Node.js with 
 ## Folder Structure
 
 ```
-chat-app/
+realtime-chat-mern/
 ├── public/                # Frontend code
 │   ├── src/              # React components and pages
 │   ├── assets/           # Static assets (images, icons, etc.)
